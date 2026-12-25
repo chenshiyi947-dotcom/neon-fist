@@ -1,8 +1,13 @@
+<<<<<<< HEAD
 ![大鹏展翅 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
+=======
+![小鹏出击 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
+![发发突围 II · Neon Break II，持剑主角与战锤首领在天台对峙](assets/images/cover.jpg)
+>>>>>>> 14a20a08a6bff05d5e3080e6c059c80bb5215e90
 
 <div align="center">
 
-# 霓虹突围 II · Neon Break II
+# 大鹏展翅 II · Neon Break II
 
 **[▶ 在线试玩](https://r414999895-source.github.io/neon-fist/)　 · 　[↓ 下载 ZIP](https://github.com/r414999895-source/neon-fist/archive/refs/heads/main.zip)　 · 　[武器与闯关指南](docs/guide.md)　 · 　[反馈问题](https://github.com/r414999895-source/neon-fist/issues/new?template=bug_report.md)**
 
